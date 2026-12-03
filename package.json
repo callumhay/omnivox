@@ -48,7 +48,7 @@
     "@babel/preset-env": "^7.14.5",
     "@babel/preset-react": "^7.14.5",
     "babel-loader": "^8.3.0",
-    "copy-webpack-plugin": "^11.0.0",
+    "copy-webpack-plugin": "^14.0.0",
     "nodemon": "^2.0.18",
     "os-browserify": "^0.3.0",
     "reload": "^3.0.4",
