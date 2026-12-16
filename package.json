@@ -41,7 +41,7 @@
     "three": "^0.138.0",
     "three-mesh-bvh": "^0.3.7",
     "tweakpane": "^3.0.2",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@babel/plugin-transform-runtime": "^7.14.5",
@@ -53,7 +53,7 @@
     "os-browserify": "^0.3.0",
     "reload": "^3.4.3",
     "watch": "^0.13.0",
-    "webpack": "^5.76.0",
+    "webpack": "^5.113.0",
     "webpack-cli": "^4.9.1",
     "webpack-node-externals": "^3.0.0"
   }
